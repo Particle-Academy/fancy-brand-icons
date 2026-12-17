@@ -31,6 +31,8 @@ upgrading.
 
 ### Security
 
+- Patch the Vite development dependency tree for GHSA-p4f5-76q4-ffq7; dev-server only; the published package is unchanged.
+
 - Update Vitest to 4.1.12 and patch the transitive undici development dependency for security fixes; dev toolchain only, nothing to do.
 
 - **Dev toolchain only — no runtime change, nothing for consumers to do.** The
